@@ -1,0 +1,212 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Hi there",
+        "Hello bot",
+        "Greetings"
+      ],
+      "responses": [
+        "Hello! I'm MediBot. How can I help you with your health-related questions today?",
+        "Hi! Please tell me your symptoms or health concern."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Take care",
+        "Exit"
+      ],
+      "responses": [
+        "Take care! Stay healthy.",
+        "Goodbye! Wishing you good health."
+      ]
+    },
+    {
+      "tag": "fever",
+      "patterns": [
+        "I have fever",
+        "High temperature",
+        "Body is hot",
+        "I am feeling feverish",
+        "Temperature is high",
+        "Fever with chills"
+      ],
+      "responses": [
+        "Fever may indicate an infection. Drink plenty of fluids, take adequate rest, and monitor your temperature. If it remains high or persists, consult a healthcare professional."
+      ]
+    },
+    {
+      "tag": "cold",
+      "patterns": [
+        "I have a cold",
+        "Runny nose",
+        "Sneezing continuously",
+        "Blocked nose",
+        "Nasal congestion"
+      ],
+      "responses": [
+        "A common cold usually improves with rest, hydration, and nutritious food. If symptoms worsen or continue for several days, consult a doctor."
+      ]
+    },
+    {
+      "tag": "cough",
+      "patterns": [
+        "Dry cough",
+        "Persistent cough",
+        "I am coughing",
+        "Severe cough",
+        "Cough with throat pain"
+      ],
+      "responses": [
+        "A cough can occur due to infections or allergies. Stay hydrated and seek medical advice if it lasts more than two weeks or is accompanied by breathing difficulty."
+      ]
+    },
+    {
+      "tag": "headache",
+      "patterns": [
+        "I have headache",
+        "Head is paining",
+        "Migraine",
+        "Pain in my head",
+        "Severe headache"
+      ],
+      "responses": [
+        "Headaches can result from stress, dehydration, or illness. Drink water, rest in a quiet place, and consult a doctor if the pain is severe or recurrent."
+      ]
+    },
+    {
+      "tag": "stomach_pain",
+      "patterns": [
+        "Stomach pain",
+        "Abdominal pain",
+        "My stomach hurts",
+        "Pain in abdomen",
+        "Stomach ache"
+      ],
+      "responses": [
+        "Stomach pain may occur due to indigestion or infection. Eat light food, stay hydrated, and seek medical advice if the pain is severe or persistent."
+      ]
+    },
+    {
+      "tag": "skin_allergy",
+      "patterns": [
+        "Skin rash",
+        "Itching",
+        "Red spots",
+        "Skin allergy",
+        "Rashes on skin"
+      ],
+      "responses": [
+        "Skin allergies may occur due to food, medication, or environmental factors. Avoid scratching and consult a dermatologist if symptoms worsen."
+      ]
+    },
+    {
+      "tag": "covid",
+      "patterns": [
+        "Loss of smell",
+        "COVID symptoms",
+        "Corona symptoms",
+        "Fever and cough",
+        "Difficulty breathing"
+      ],
+      "responses": [
+        "If you suspect COVID-19, isolate yourself, wear a mask, and consult a healthcare provider for testing and treatment guidance."
+      ]
+    },
+    {
+      "tag": "mental_health",
+      "patterns": [
+        "Feeling anxious",
+        "Depressed",
+        "I feel stressed",
+        "Mental health",
+        "Feeling lonely"
+      ],
+      "responses": [
+        "Your mental health is important. Consider talking to someone you trust or a qualified mental health professional if these feelings persist."
+      ]
+    },
+    {
+      "tag": "first_aid",
+      "patterns": [
+        "Minor burn",
+        "Cut on hand",
+        "Bleeding",
+        "First aid",
+        "Small wound"
+      ],
+      "responses": [
+        "Clean the affected area with clean water and apply appropriate first aid. If bleeding is severe or the injury is serious, seek immediate medical care."
+      ]
+    },
+    {
+      "tag": "emergency",
+      "patterns": [
+        "Emergency",
+        "I met with an accident",
+        "I had an accident",
+        "Road accident",
+        "Bike accident",
+        "Car accident",
+        "I am unconscious",
+        "Someone is unconscious",
+        "Chest pain",
+        "Heart attack",
+        "Severe bleeding",
+        "Broken bone",
+        "Difficulty breathing",
+        "Need ambulance",
+        "Medical emergency"
+     ],
+     "responses": [
+       "This appears to be a medical emergency. Please call your local emergency services or visit the nearest hospital immediately."
+      ]
+    },
+    {
+      "tag": "appointment",
+      "patterns": [
+        "Book appointment",
+        "Need a doctor",
+        "Doctor consultation",
+        "Hospital appointment"
+      ],
+      "responses": [
+        "Please contact your nearest hospital or healthcare provider to schedule an appointment with a qualified doctor."
+      ]
+    },
+    {
+      "tag": "medicine",
+      "patterns": [
+        "Can I take medicine",
+        "Medicine for fever",
+        "Painkiller",
+        "Medication"
+      ],
+      "responses": [
+        "I cannot prescribe medications. Please consult a qualified healthcare professional before taking any medicine."
+      ]
+    },
+    {
+      "tag": "about_bot",
+      "patterns": [
+        "Who are you",
+        "What is MediBot",
+        "Tell me about yourself",
+        "About this chatbot"
+      ],
+      "responses": [
+        "I am MediBot, an NLP-based medical chatbot designed to provide general healthcare information. I do not replace professional medical advice."
+      ]
+    }
+  ]
+}
